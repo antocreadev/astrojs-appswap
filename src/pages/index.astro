@@ -1,11 +1,165 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout>
-	<Welcome />
+  <!-- Header -->
+  <header class="container mx-auto px-6 py-6">
+    <nav class="flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img
+          src="/logo-appswap-nobg.png"
+          alt="AppSwap Logo"
+          class="h-32 w-auto"
+        />
+      </div>
+      <a
+        href="mailto:placeswapfrance@gmail.com"
+        class="text-sm text-slate-400 hover:text-white transition-colors"
+      >
+        Contact
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="container mx-auto px-6">
+    <section class="py-20 md:py-32 text-center">
+      <div class="max-w-4xl mx-auto">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">
+          <span class="text-blue-500">Développement</span> &
+          <span class="text-orange-500">Solutions</span> Informatiques
+        </h1>
+        <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">
+          Création de sites web, applications et systèmes informatiques sur
+          mesure pour votre entreprise.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="mailto:placeswapfrance@gmail.com"
+            class="bg-gradient-to-r from-blue-500 to-orange-500 text-white px-8 py-4 rounded-lg font-semibold hover:opacity-90 transition-opacity"
+          >
+            Nous contacter
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 border-t border-slate-800">
+      <h2 class="text-3xl font-bold text-center mb-16">
+        Nos <span class="text-orange-500">Services</span>
+      </h2>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div
+          class="bg-slate-900 p-8 rounded-xl border border-slate-800 hover:border-blue-500/50 transition-colors"
+        >
+          <div
+            class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6"
+          >
+            <svg
+              class="w-6 h-6 text-blue-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Développement Web</h3>
+          <p class="text-slate-400">
+            Sites internet modernes et performants adaptés à vos besoins.
+          </p>
+        </div>
+        <div
+          class="bg-slate-900 p-8 rounded-xl border border-slate-800 hover:border-orange-500/50 transition-colors"
+        >
+          <div
+            class="w-12 h-12 bg-orange-500/20 rounded-lg flex items-center justify-center mb-6"
+          >
+            <svg
+              class="w-6 h-6 text-orange-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Applications</h3>
+          <p class="text-slate-400">
+            Programmation de logiciels et outils informatiques sur mesure.
+          </p>
+        </div>
+        <div
+          class="bg-slate-900 p-8 rounded-xl border border-slate-800 hover:border-blue-500/50 transition-colors"
+        >
+          <div
+            class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6"
+          >
+            <svg
+              class="w-6 h-6 text-blue-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Réseaux & Intranet</h3>
+          <p class="text-slate-400">
+            Maintenance et développement de systèmes informatiques.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 mt-20">
+    <div class="container mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <img
+            src="/logo-appswap-nobg.png"
+            alt="AppSwap Logo"
+            class="h-32 w-auto mb-4"
+          />
+          <p class="text-slate-400 text-sm max-w-md">
+            Développement et maintenance de sites internet, réseaux intranet et
+            systèmes informatiques.
+          </p>
+        </div>
+        <div class="md:text-right">
+          <h4 class="font-semibold mb-3">Informations légales</h4>
+          <p class="text-slate-400 text-sm">
+            <strong class="text-white">AppSwap</strong> - SAS au capital de 100,00
+            €<br />
+            RCS Bastia 990 234 759<br />
+            Route de l'Aéroport, Résidence Mezzana App 1<br />
+            20290 Lucciana, Corse
+          </p>
+        </div>
+      </div>
+      <div
+        class="border-t border-slate-800 mt-8 pt-8 text-center text-slate-500 text-sm"
+      >
+        © 2025 AppSwap. Tous droits réservés.
+      </div>
+    </div>
+  </footer>
 </Layout>
